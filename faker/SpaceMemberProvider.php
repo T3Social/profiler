@@ -16,9 +16,7 @@ class SpaceMemberProvider extends Base
 
     public function memberSpace()
     {
-        if (!isset(static::$members[static::$index])) {
-            static::$members[static::$index] = 1;
-        }
+        static::$members[static::$index] ??= 1;
 
         ++static::$members[static::$index];
 
